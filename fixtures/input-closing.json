@@ -1,0 +1,236 @@
+{
+  "report_type": "closing",
+  "report_date": "2026-11-25",
+  "stocks": [
+    {
+      "code": "600000",
+      "name": "浦发银行",
+      "market": "SSE",
+      "type": "holding",
+      "quote": {
+        "open": 10.36,
+        "high": 10.36,
+        "low": 10.36,
+        "close": 10.36,
+        "change_pct": 1.2,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/q-pf",
+        "verified": true
+      },
+      "announcements": [
+        {
+          "title": "关于以集中竞价交易方式回购股份的进展公告",
+          "url": "https://example.com/pf-buyback",
+          "summary": "公告写明截至11月24日累计回购股数与金额，未披露方案变更。",
+          "published_at": "2026-11-25 08:10",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "market": "SZSE",
+      "type": "holding",
+      "quote": {
+        "open": 268.4,
+        "high": 268.4,
+        "low": 268.4,
+        "close": 268.4,
+        "change_pct": 2.4,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/q-catl",
+        "verified": true
+      },
+      "financials": [
+        {
+          "period": "2026年第三季度",
+          "revenue": "1120亿元",
+          "revenue_yoy": "+12%",
+          "net_profit": "186亿元",
+          "net_profit_yoy": "+8%",
+          "as_of": "2026-11-25",
+          "source_url": "https://example.com/catl-fin",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "market": "SSE",
+      "type": "holding",
+      "quote": {
+        "open": 1488,
+        "high": 1488,
+        "low": 1488,
+        "close": 1488,
+        "change_pct": 0.4,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/q-mt",
+        "verified": true
+      }
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "market": "SSE",
+      "type": "holding",
+      "quote": {
+        "open": 38.2,
+        "high": 38.2,
+        "low": 38.2,
+        "close": 38.2,
+        "change_pct": 0.6,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/q-cmb",
+        "verified": true
+      },
+      "risk_facts": [
+        {
+          "fact": "诉讼进展仍处已披露状态",
+          "active": true,
+          "as_of": "2026-11-25",
+          "source_url": "https://example.com/risk-cmb",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "market": "SZSE",
+      "type": "watchlist",
+      "quote": {
+        "open": 612.5,
+        "high": 612.5,
+        "low": 612.5,
+        "close": 612.5,
+        "change_pct": 7.8,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/q-zj",
+        "verified": true
+      }
+    },
+    {
+      "code": "601138",
+      "name": "工业富联",
+      "market": "SSE",
+      "type": "watchlist",
+      "quote": {
+        "open": 22.4,
+        "high": 22.4,
+        "low": 22.4,
+        "close": 22.4,
+        "change_pct": -1.1,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/q-fox",
+        "verified": true
+      },
+      "announcements": [
+        {
+          "title": "关于股东减持计划实施完毕的提示性公告",
+          "url": "https://example.com/fox-1",
+          "summary": "减持计划已实施完毕。",
+          "published_at": "2026-11-18 20:00",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "relation_records": [
+    {
+      "source_name": "示例制造乙",
+      "source_code": "000000",
+      "relation_type": "供应商",
+      "subject": "前五名供应商名单",
+      "related_codes": [
+        "600000"
+      ],
+      "description": "年度报告列示的供应商名单包含该证券代码",
+      "relationship_basis": "公司公告明确披露",
+      "as_of": "2026-11-25",
+      "url": "https://example.com/rel-pf",
+      "verified": true
+    }
+  ],
+  "consistency_records": [
+    {
+      "fact_key": "300750:营业收入",
+      "code": "300750",
+      "source": "交易所披露摘录",
+      "value": "1120",
+      "unit": "亿元",
+      "as_of": "2026-11-25",
+      "url": "https://example.com/catl-fin",
+      "verified": true
+    },
+    {
+      "fact_key": "300750:营业收入",
+      "code": "300750",
+      "source": "另一份公开摘录",
+      "value": "1096",
+      "unit": "亿元",
+      "as_of": "2026-11-25",
+      "url": "https://example.com/catl-alt",
+      "verified": true
+    }
+  ],
+  "market": {
+    "indices": [
+      {
+        "name": "上证指数",
+        "change_pct": "+0.42%",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/idx",
+        "verified": true
+      },
+      {
+        "name": "深证成指",
+        "change_pct": "+0.71%",
+        "as_of": "2026-11-25 15:00",
+        "source_url": "https://example.com/idx",
+        "verified": true
+      }
+    ],
+    "advancers": {
+      "value": 2104,
+      "as_of": "2026-11-25 15:00",
+      "source_url": "https://example.com/br",
+      "verified": true
+    },
+    "decliners": {
+      "value": 2688,
+      "as_of": "2026-11-25 15:00",
+      "source_url": "https://example.com/br",
+      "verified": true
+    },
+    "limit_up": {
+      "value": 42,
+      "as_of": "2026-11-25 15:00",
+      "source_url": "https://example.com/br",
+      "verified": true
+    },
+    "limit_down": {
+      "value": 11,
+      "as_of": "2026-11-25 15:00",
+      "source_url": "https://example.com/br",
+      "verified": true
+    },
+    "turnover": {
+      "value": "1.86万亿元",
+      "as_of": "2026-11-25 15:00",
+      "source_url": "https://example.com/br",
+      "verified": true
+    }
+  },
+  "market_open_day": true,
+  "banner": "合成示例，不是今日行情",
+  "collection_status": "合成示例。链接是 example.com，不能当作真实公告或行情。"
+}

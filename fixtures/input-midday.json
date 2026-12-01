@@ -1,0 +1,156 @@
+{
+  "report_type": "midday",
+  "report_date": "2026-11-25",
+  "stocks": [
+    {
+      "code": "600000",
+      "name": "浦发银行",
+      "market": "SSE",
+      "type": "holding",
+      "quote": {
+        "open": 10.28,
+        "high": 10.28,
+        "low": 10.28,
+        "close": 10.28,
+        "change_pct": 0.4,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 11:30",
+        "source_url": "https://example.com/q-pf-am",
+        "verified": true
+      },
+      "announcements": [
+        {
+          "title": "关于以集中竞价交易方式回购股份的进展公告",
+          "url": "https://example.com/pf-buyback",
+          "summary": "公告写明截至11月24日累计回购股数与金额，未披露方案变更。",
+          "published_at": "2026-11-25 07:40",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "market": "SZSE",
+      "type": "watchlist",
+      "quote": {
+        "open": 598,
+        "high": 598,
+        "low": 598,
+        "close": 598,
+        "change_pct": 6.1,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 11:30",
+        "source_url": "https://example.com/q-zj-am",
+        "verified": true
+      }
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "market": "SSE",
+      "type": "holding",
+      "quote": {
+        "open": 38.05,
+        "high": 38.05,
+        "low": 38.05,
+        "close": 38.05,
+        "change_pct": 0.2,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 11:30",
+        "source_url": "https://example.com/q-cmb-am",
+        "verified": true
+      },
+      "risk_facts": [
+        {
+          "fact": "诉讼进展仍处已披露状态",
+          "active": true,
+          "as_of": "2026-11-25",
+          "source_url": "https://example.com/risk-cmb",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "market": "SSE",
+      "type": "holding",
+      "quote": {
+        "open": 1492,
+        "high": 1492,
+        "low": 1492,
+        "close": 1492,
+        "change_pct": 0.6,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 11:30",
+        "source_url": "https://example.com/q-mt-am",
+        "verified": true
+      }
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "market": "SZSE",
+      "type": "holding",
+      "quote": {
+        "open": 264,
+        "high": 264,
+        "low": 264,
+        "close": 264,
+        "change_pct": 0.8,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 11:30",
+        "source_url": "https://example.com/q-catl-am",
+        "verified": true
+      }
+    }
+  ],
+  "market": {
+    "indices": [
+      {
+        "name": "上证指数",
+        "change_pct": "+0.18%",
+        "as_of": "2026-11-25 11:30",
+        "source_url": "https://example.com/idx-am",
+        "verified": true
+      }
+    ],
+    "advancers": {
+      "value": 1802,
+      "as_of": "2026-11-25 11:30",
+      "source_url": "https://example.com/br-am",
+      "verified": true
+    },
+    "decliners": {
+      "value": 2401,
+      "as_of": "2026-11-25 11:30",
+      "source_url": "https://example.com/br-am",
+      "verified": true
+    },
+    "limit_up": {
+      "value": 28,
+      "as_of": "2026-11-25 11:30",
+      "source_url": "https://example.com/br-am",
+      "verified": true
+    },
+    "limit_down": {
+      "value": 6,
+      "as_of": "2026-11-25 11:30",
+      "source_url": "https://example.com/br-am",
+      "verified": true
+    },
+    "turnover": {
+      "value": "",
+      "as_of": "2026-11-25 11:30",
+      "source_url": "https://example.com/br-am",
+      "verified": false
+    }
+  },
+  "missing_items": [
+    "上午成交额未取得"
+  ],
+  "market_open_day": true,
+  "banner": "合成示例，不是今日行情",
+  "collection_status": "合成示例。链接是 example.com，不能当作真实公告或行情。"
+}

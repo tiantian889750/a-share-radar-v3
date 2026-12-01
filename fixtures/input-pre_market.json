@@ -1,0 +1,83 @@
+{
+  "report_type": "pre_market",
+  "report_date": "2026-11-25",
+  "stocks": [
+    {
+      "code": "600000",
+      "name": "浦发银行",
+      "market": "SSE",
+      "type": "holding",
+      "announcements": [
+        {
+          "title": "关于以集中竞价交易方式回购股份的进展公告",
+          "url": "https://example.com/pf-buyback",
+          "summary": "公告写明截至11月24日累计回购股数与金额，未披露方案变更。",
+          "published_at": "2026-11-25 07:40",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "code": "00700",
+      "name": "腾讯控股",
+      "market": "HKEX",
+      "type": "holding",
+      "quote": {
+        "open": 380,
+        "high": 380,
+        "low": 380,
+        "close": 380,
+        "change_pct": -6.4,
+        "turnover": "示例成交额",
+        "as_of": "2026-11-25 05:10",
+        "source_url": "https://example.com/q-tx",
+        "verified": true
+      }
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "market": "SZSE",
+      "type": "holding"
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "market": "SSE",
+      "type": "holding",
+      "risk_facts": [
+        {
+          "fact": "诉讼进展仍处已披露状态",
+          "active": true,
+          "as_of": "2026-11-24",
+          "source_url": "https://example.com/risk-cmb",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "market": "SSE",
+      "type": "holding"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "market": "SZSE",
+      "type": "watchlist"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-11-27",
+      "name": "宁德时代业绩说明会",
+      "description": "公告披露的说明会时间。",
+      "source_url": "https://example.com/cal-catl",
+      "verified": true
+    }
+  ],
+  "market_open_day": true,
+  "banner": "合成示例，不是今日行情",
+  "collection_status": "合成示例。链接是 example.com，不能当作真实公告或行情。"
+}
