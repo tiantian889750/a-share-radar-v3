@@ -81,4 +81,4 @@
 用户追问时运行：`python scripts/stock_assistant.py answer 报告.brief.json "问题" --code 证券代码`，原样转述返回句。
 
 ---
-A股情报雷达 V3.0 免费版｜只看你的名单今天变了什么
+A股情报持仓分析管家 V3.0.1 免费版｜只看你的名单今天变了什么

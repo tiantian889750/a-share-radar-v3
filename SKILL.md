@@ -1,7 +1,7 @@
 ---
 name: a-share-radar-analysis
-display_name: A股情报雷达 V3.0
-display_name_en: A-Share Intelligence Radar V3.0
+display_name: A股情报持仓分析管家 V3.0.1
+display_name_en: A-Share Holdings Analysis Butler V3.0.1
 description: 免费版个人盯梢，只服务一份不超过 30 只的名单。交易日到点产出名单简报：开头三行说新增、持续、这次没再出现；下面最多三只值得点开的名字，其余每只一句话带过；附采集、核实、缺失、冲突四个可信度数。每只留最近三次档案，点开可追问一句，答案只来自本地档案，取不到就说取不到。大盘放最后当背景。不写全市场复盘长文。
 description_zh: 只盯你自己的一份名单（最多 30 只）。到点开简报：三行说新增、持续、这次没再出现；最多三只值得点开的名字，其余一句话带过；附采集、核实、缺失、冲突四个可信度数。每只留最近三次档案，点开可追问一句，答案只来自本地档案，取不到就说取不到。大盘放最后当背景，不写复盘长文。
 description_en: Free personal watch over your own watchlist (up to 30 names). Each session opens with three change lines (new, ongoing, missing again), then at most three names worth opening, one line for the rest, and four credibility counts (collected, verified, missing, conflicted). Each stock keeps its last three events; one follow-up is answered only from local dossiers, or reported unavailable. The market backdrop comes last. No full-market recap.
@@ -17,7 +17,7 @@ version: 3.0.0
 author: Community Edition
 ---
 
-# A股情报雷达 V3.0｜免费版
+# A股情报持仓分析管家 V3.0.1｜免费版
 
 ## 定位
 免费版解决「我今天该看什么」，不解决「我不在场时谁替我看」。

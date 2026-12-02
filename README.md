@@ -1,4 +1,4 @@
-# A股情报雷达 V3.0 · 免费版
+# A股情报持仓分析管家 V3.0.1 · 免费版
 
 ![封面 banner](docs/images/cover-banner.png)
 

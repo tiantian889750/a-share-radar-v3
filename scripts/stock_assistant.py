@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A股情报雷达 V3.0 免费版 deterministic core.
+"""A股情报持仓分析管家 V3.0.1 免费版 deterministic core.
 
 No network collection, no scheduler, no push. Renders a watchlist-first brief:
 three-line delta, at most three names to open, one row per name, credibility,
@@ -1157,7 +1157,7 @@ def render_markdown(brief):
         f"用户追问时运行：`python scripts/stock_assistant.py answer 报告.brief.json \"问题\" --code 证券代码`，原样转述返回句。",
         "",
         "---",
-        "A股情报雷达 V3.0 免费版｜只看你的名单今天变了什么",
+        "A股情报持仓分析管家 V3.0.1 免费版｜只看你的名单今天变了什么",
     ]
     text = "\n".join(lines).rstrip() + "\n"
     assert_clean(text)
@@ -1176,7 +1176,7 @@ def _inline_md(text):
     return esc
 
 
-def render_html(md, title="A股情报雷达"):
+def render_html(md, title="A股情报持仓分析管家"):
     """Legacy markdown converter. Product HTML is render_brief_html."""
     body = []
     in_list = False
@@ -1216,7 +1216,7 @@ def render_html(md, title="A股情报雷达"):
             if section_open:
                 body.append("</section>")
                 section_open = False
-            body.append("<footer>A股情报雷达 V3.0 免费版</footer>")
+            body.append("<footer>A股情报持仓分析管家 V3.0.1 免费版</footer>")
         elif line.strip():
             close_list()
             body.append("<p>" + _inline_md(line) + "</p>")
@@ -1237,7 +1237,7 @@ def render_html(md, title="A股情报雷达"):
 
 
 def render_brief_html(brief, title=None):
-    title = title or (brief.get("title") or "A股情报雷达")
+    title = title or (brief.get("title") or "A股情报持仓分析管家")
     if brief.get("closed"):
         md = render_markdown(brief)
         return render_html(md, title)
@@ -1335,7 +1335,7 @@ def render_brief_html(brief, title=None):
     parts.append(
         """<form id="askbox"><label for="q">就这一句</label><div class="askrow"><input id="q" name="q" maxlength="80" placeholder="带上名称，例如：浦发银行来源在哪" autocomplete="off"><button type="submit">问</button></div><p id="aska" class="answer" hidden></p></form>"""
     )
-    parts.append("<footer><p>A股情报雷达 V3.0 免费版</p></footer>")
+    parts.append("<footer><p>A股情报持仓分析管家 V3.0.1 免费版</p></footer>")
     body = "".join(parts)
     style = """
 :root{--paper:#f3efe6;--surface:#fffdf8;--ink:#1e1a16;--muted:#6f675c;--line:#e4dccb;--mark:#9d2c22;--mark-soft:#f8ebe7}
@@ -1406,7 +1406,7 @@ def _load(path):
 
 
 def main():
-    p = argparse.ArgumentParser(description="A股情报雷达 V3.0 免费版")
+    p = argparse.ArgumentParser(description="A股情报持仓分析管家 V3.0.1 免费版")
     sub = p.add_subparsers(dest="cmd", required=True)
     w = sub.add_parser("validate-watchlist")
     w.add_argument("csv_path")

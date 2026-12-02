@@ -1,11 +1,11 @@
 ---
 name: radar-orchestrator
-display_name: 情报雷达总控
+display_name: 持仓分析管家总控
 description: 按名单生成三行变化和最多三只只需看的简报，并调度事件、档案、核查与追问。
 version: 3.0.0
 ---
 
-# 情报雷达总控
+# 持仓分析管家总控
 读取 `config/watchlist.csv`。超过 30 只或第二份名单，停止。
 先定时段：盘前、午间、收盘。休市不出交易简报。
 
