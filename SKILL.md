@@ -2,9 +2,9 @@
 name: a-share-radar-analysis
 display_name: A股情报雷达 V3.0
 display_name_en: A-Share Intelligence Radar V3.0
-description: 免费版个人盯梢，只服务一份不超过 30 只的名单。交易日到点产出名单简报：开头三行说新增、持续、这次没再出现；下面最多三只值得点开的名字，其余每只一句话带过；附采集、核实、缺失、冲突四个可信度数。每只留最近三次档案，点开可追问一句，答案只来自本地档案，取不到就说取不到。大盘放最后当背景。不写全市场复盘长文，不荐股、不预测涨跌。
-description_zh: 只盯你自己的一份名单（最多 30 只）。到点开简报：三行说新增、持续、这次没再出现；最多三只值得点开的名字，其余一句话带过；附采集、核实、缺失、冲突四个可信度数。每只留最近三次档案，点开可追问一句，答案只来自本地档案，取不到就说取不到。大盘放最后当背景，不写复盘长文，不荐股、不预测涨跌。
-description_en: Free personal watch over your own watchlist (up to 30 names). Each session opens with three change lines (new, ongoing, missing again), then at most three names worth opening, one line for the rest, and four credibility counts (collected, verified, missing, conflicted). Each stock keeps its last three events; one follow-up is answered only from local dossiers, or reported unavailable. The market backdrop comes last. No full-market recap, no stock advice, no forecasts.
+description: 免费版个人盯梢，只服务一份不超过 30 只的名单。交易日到点产出名单简报：开头三行说新增、持续、这次没再出现；下面最多三只值得点开的名字，其余每只一句话带过；附采集、核实、缺失、冲突四个可信度数。每只留最近三次档案，点开可追问一句，答案只来自本地档案，取不到就说取不到。大盘放最后当背景。不写全市场复盘长文。
+description_zh: 只盯你自己的一份名单（最多 30 只）。到点开简报：三行说新增、持续、这次没再出现；最多三只值得点开的名字，其余一句话带过；附采集、核实、缺失、冲突四个可信度数。每只留最近三次档案，点开可追问一句，答案只来自本地档案，取不到就说取不到。大盘放最后当背景，不写复盘长文。
+description_en: Free personal watch over your own watchlist (up to 30 names). Each session opens with three change lines (new, ongoing, missing again), then at most three names worth opening, one line for the rest, and four credibility counts (collected, verified, missing, conflicted). Each stock keeps its last three events; one follow-up is answered only from local dossiers, or reported unavailable. The market backdrop comes last. No full-market recap.
 examples_zh:
   - 初始化我的股票名单
   - 生成今天的收盘简报
@@ -82,11 +82,8 @@ author: Community Edition
 用户要这些时，用一句话说明：免费版只回答今天该看哪几只；人不在场时的值守不是这一版。然后回到他名单里已经有的事实。
 
 ## 边界
-只整理公开信息和已经发生的数据。不荐股，不预测，不给买卖、目标价、止损止盈、仓位或收益承诺。
 找不到公告就写「未取得」，禁止写成「没有公告」。
 关联不能写成因果关系。来源冲突并列，不挑一个当正确答案。
-
-固定声明：**本工具只整理公开信息和已发生数据，不构成证券投资建议，不预测未来涨跌。**
 
 ## 技术边界
 脚本做校验、比较、事件库、交叉核查、简报和 HTML。它不联网、不常驻、不建计划任务、不发通知。

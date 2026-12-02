@@ -56,7 +56,7 @@ class TestV2(unittest.TestCase):
     def test_all_reports(self):
         for mode in ("pre_market", "midday", "closing"):
             out = sa.render({"report_type": mode, "report_date": "2026-11-25", "market_open_day": True, "stocks": []})
-            self.assertIn("不构成证券投资建议", out)
+            self.assertIn("我的名单", out)
 
     def test_holdings_before_watchlist(self):
         d = {

@@ -26,7 +26,6 @@ FREE_CAP = 30
 MOVE_ABS = 5.0
 TITLES = {"pre_market": "盘前", "midday": "午间", "closing": "收盘"}
 SLOTS = {"pre_market": "盘前 08:50", "midday": "午间 11:45", "closing": "收盘 17:40"}
-DISCLAIMER = "本报告只整理公开信息和已发生数据，不构成证券投资建议，不预测未来涨跌。"
 FALLBACK = "这句话对不上档案里的短问。可以问：和上一份比多了什么、来源在哪、最近三次有什么。档案里没有的，不会补。"
 EMPTY_MUST = "今天没有需要点开的变化。"
 MUST_STATUSES = {"新增公告", "本次公告", "财报已出", "今日异动", "隔夜变动", "有龙虎榜", "风险在档", "关联披露"}
@@ -942,7 +941,6 @@ def build_brief(data, diff=None, db_path=None):
             "report_type": typ,
             "report_date": rdate,
             "slot_label": SLOTS[typ],
-            "disclaimer": DISCLAIMER,
             "banner": data.get("banner") or "",
         }
     stocks = data.get("stocks") or []
@@ -1028,7 +1026,6 @@ def build_brief(data, diff=None, db_path=None):
         "credibility": cred,
         "collection_status": data.get("collection_status") or "",
         "voice": "",
-        "disclaimer": DISCLAIMER,
         "fallback_answer": FALLBACK,
     }
     names = "、".join(m["name"] for m in must)
@@ -1084,15 +1081,12 @@ def render_markdown(brief):
         return (
             f"# {brief.get('title') or '我的名单'}\n\n"
             f"**{brief.get('report_date')}｜{brief.get('state')}**\n\n"
-            "本次不生成交易时段报告。\n\n"
-            f"> {DISCLAIMER}\n"
+            "本次不生成交易时段报告。\n"
         )
     cred = brief["credibility"]
     lines = [
         f"# {brief['title']}",
         f"**{brief['report_date']}｜{brief['slot_label']}**",
-        "",
-        f"> {DISCLAIMER}",
         "",
     ]
     if brief.get("banner"):
@@ -1341,7 +1335,7 @@ def render_brief_html(brief, title=None):
     parts.append(
         """<form id="askbox"><label for="q">就这一句</label><div class="askrow"><input id="q" name="q" maxlength="80" placeholder="带上名称，例如：浦发银行来源在哪" autocomplete="off"><button type="submit">问</button></div><p id="aska" class="answer" hidden></p></form>"""
     )
-    parts.append(f"<footer><p>{html.escape(DISCLAIMER)}</p><p>A股情报雷达 V3.0 免费版</p></footer>")
+    parts.append("<footer><p>A股情报雷达 V3.0 免费版</p></footer>")
     body = "".join(parts)
     style = """
 :root{--paper:#f3efe6;--surface:#fffdf8;--ink:#1e1a16;--muted:#6f675c;--line:#e4dccb;--mark:#9d2c22;--mark-soft:#f8ebe7}
